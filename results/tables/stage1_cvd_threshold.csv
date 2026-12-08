@@ -1,0 +1,3 @@
+"population","variable","N","n","estimate","lower","upper","effective_n","adjusted_effective_n","df","unreliable"
+"Primary_nonusers","cvd_threshold",250,26,12.5973295262886,6.99756354337487,20.3538517434839,112.562315318633,108.231084936215,50,FALSE
+"All_borderline","cvd_threshold",284,35,13.1682515322879,7.87566523906646,20.2202687256233,134.718955151417,129.85867981668,54,FALSE

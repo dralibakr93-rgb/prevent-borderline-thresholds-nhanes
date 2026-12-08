@@ -1,0 +1,7 @@
+"measure","unit","n","N","estimate","lower","upper","NCHS_status","interval_method","note"
+"never_told_high_bp","%",183,255,67.2441292785377,57.5382760717426,75.9753431428787,"PRESENT: meets numerical NCHS criteria","Korn-Graubard 95% CI with design df","Denominator excludes BPQ020 = 7 (refused): 0; BPQ020 = 9 (don't know): 0; missing: 0"
+"never_told_high_bp_below_both","%",158,225,65.3554994039098,54.661576022201,75.0206667196286,"PRESENT: meets numerical NCHS criteria","Korn-Graubard 95% CI with design df","Denominator excludes BPQ020 = 7 (refused): 0; BPQ020 = 9 (don't know): 0; missing: 0"
+"systolic_140_or_higher","%",218,255,81.3056180995536,70.8131334904909,89.2786578081502,"PRESENT: meets numerical NCHS criteria","Korn-Graubard 95% CI with design df",""
+"bp_160_100_or_higher","%",47,255,15.5177329063733,9.55769045656647,23.253309307014,"PRESENT: meets numerical NCHS criteria","Korn-Graubard 95% CI with design df",""
+"mean_systolic","mmHg",,255,145.903174951247,143.944348834009,147.862001068485,"Not applicable (mean); relative standard error 0.7%","Design-based mean, t interval with 46 design df",""
+"mean_diastolic","mmHg",,255,86.6642119268021,84.9857552212608,88.3426686323434,"Not applicable (mean); relative standard error 1.0%","Design-based mean, t interval with 46 design df",""

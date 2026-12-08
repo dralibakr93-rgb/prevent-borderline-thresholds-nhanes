@@ -1,0 +1,24 @@
+item,file,filter,column,scale,decimals,reported
+Primary sample n,sample_flow,"sample == 'Primary 2011-March 2020' & item == 'Not using statins'",n,1,0,1383
+Weighted population (millions),population_totals,"quantity == 'Borderline, not using statins'",millions,1,1,13.7
+Either threshold %,thresholds_next_steps,"variable == 'any_threshold'",value,1,1,17.0
+Either threshold lower,thresholds_next_steps,"variable == 'any_threshold'",lower,1,1,13.5
+Either threshold upper,thresholds_next_steps,"variable == 'any_threshold'",upper,1,1,21.0
+CVD threshold %,thresholds_next_steps,"variable == 'cvd_threshold'",value,1,1,15.4
+HF threshold %,thresholds_next_steps,"variable == 'hf_threshold'",value,1,1,5.4
+HF threshold lower,thresholds_next_steps,"variable == 'hf_threshold'",lower,1,1,3.7
+HF threshold upper,thresholds_next_steps,"variable == 'hf_threshold'",upper,1,1,7.5
+BP or diabetes next step %,clinical_definition_sensitivity,"population == 'Primary nonusers' & metric == 'non_hf_union'",percent,1,1,3.4
+BP or diabetes next step lower,clinical_definition_sensitivity,"population == 'Primary nonusers' & metric == 'non_hf_union'",lower,1,1,2.2
+BP or diabetes next step upper,clinical_definition_sensitivity,"population == 'Primary nonusers' & metric == 'non_hf_union'",upper,1,1,4.9
+At least one next step %,thresholds_next_steps,"variable == 'strict_any'",value,1,1,8.4
+At least one next step lower,thresholds_next_steps,"variable == 'strict_any'",lower,1,1,6.2
+At least one next step upper,thresholds_next_steps,"variable == 'strict_any'",upper,1,1,11.0
+Untreated stage 2 BP %,table2_bp_review_categories,"key == 'u_st2'",overall,1,1,18.2
+Untreated stage 2 BP lower,table2_bp_review_categories,"key == 'u_st2'",overall_lower,1,1,14.8
+Untreated stage 2 BP upper,table2_bp_review_categories,"key == 'u_st2'",overall_upper,1,1,22.0
+Untreated stage 2 BP share below both %,table2_bp_review_categories,"key == 'u_st2'",share_below,1,1,92.7
+Untreated stage 1 BP without diabetes or kidney marker n,stage1_cvd_threshold,"population == 'Primary_nonusers'",N,1,0,250
+Untreated stage 1 BP: CVD threshold %,stage1_cvd_threshold,"population == 'Primary_nonusers'",estimate,1,1,12.6
+At least one next step with imputation %,missing_input_imputation_pooled,"metric == 'strict_any'",percent,1,1,8.2
+Either threshold with statin users %,statin_user_sensitivity,"population == 'All_borderline' & variable == 'any_threshold'",estimate,1,1,22.1

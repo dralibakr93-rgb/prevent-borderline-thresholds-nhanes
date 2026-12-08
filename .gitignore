@@ -1,0 +1,4 @@
+.DS_Store
+data/raw/nhanes/*.xpt
+data/analytic/*.rds
+*.rds

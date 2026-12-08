@@ -1,0 +1,9 @@
+"item","n"
+"clinical_candidates",16883
+"missing_inputs",2260
+"outside_ranges_complete",2198
+"BMI_ge40_complete_candidates",1220
+"BMI_ge40_all_candidates",1400
+"borderline_statin_users",422
+"missing_and_out_of_range_observed",302
+"any_observed_out_of_range",2500

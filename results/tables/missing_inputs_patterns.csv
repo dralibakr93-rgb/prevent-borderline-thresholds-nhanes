@@ -1,0 +1,22 @@
+"pattern","n","percent_of_candidates_with_missing_input"
+"Blood sample (total cholesterol, HDL cholesterol or creatinine)",891,39.4247787610619
+"Systolic BP",739,32.6991150442478
+"Statin use",231,10.2212389380531
+"Blood sample (total cholesterol, HDL cholesterol or creatinine) + Systolic BP",120,5.30973451327434
+"Body mass index",96,4.24778761061947
+"Systolic BP + Body mass index",56,2.47787610619469
+"Questionnaire (diabetes, smoking or BP treatment)",35,1.54867256637168
+"Blood sample (total cholesterol, HDL cholesterol or creatinine) + Statin use",23,1.01769911504425
+"Blood sample (total cholesterol, HDL cholesterol or creatinine) + Body mass index",18,0.79646017699115
+"Systolic BP + Statin use",17,0.752212389380531
+"Blood sample (total cholesterol, HDL cholesterol or creatinine) + Systolic BP + Body mass index",14,0.619469026548673
+"Blood sample (total cholesterol, HDL cholesterol or creatinine) + Systolic BP + Statin use",7,0.309734513274336
+"Body mass index + Statin use",6,0.265486725663717
+"Blood sample (total cholesterol, HDL cholesterol or creatinine) + Questionnaire (diabetes, smoking or BP treatment)",2,0.0884955752212389
+"Systolic BP + Questionnaire (diabetes, smoking or BP treatment)",2,0.0884955752212389
+"Blood sample (total cholesterol, HDL cholesterol or creatinine) + Body mass index + Statin use",1,0.0442477876106195
+"Blood sample (total cholesterol, HDL cholesterol or creatinine) + Systolic BP + Body mass index + Statin use",1,0.0442477876106195
+"Systolic BP + Body mass index + Statin use",1,0.0442477876106195
+"Number of missing inputs: 1",1160,51.3274336283186
+"Number of missing inputs: 2",91,4.02654867256637
+"Number of missing inputs: 3 or more",1009,44.646017699115

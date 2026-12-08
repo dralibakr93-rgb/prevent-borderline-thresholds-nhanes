@@ -1,0 +1,20 @@
+"variable","label","role","missing_n","missing_percent","imputed","method","predictors","Rhat_chain_mean"
+"age","Age","PREVENT input",0,0,FALSE,"Complete; predictor only","",
+"sex","Sex","PREVENT input",0,0,FALSE,"Complete; predictor only","",
+"tc","Total cholesterol","PREVENT input",1012,5.99419534442931,TRUE,"Predictive mean matching, 5 donors","All other variables in this table",1.00809776946618
+"hdl","HDL cholesterol","PREVENT input",1012,5.99419534442931,TRUE,"Predictive mean matching, 5 donors","All other variables in this table",0.986790453187649
+"sbp","Systolic BP","PREVENT input",957,5.66842385831902,TRUE,"Predictive mean matching, 5 donors","All other variables in this table",1.01111672105923
+"log_scr","Serum creatinine (log scale; gives eGFR)","PREVENT input",1073,6.35550553811526,TRUE,"Predictive mean matching, 5 donors","All other variables in this table",0.977287501722594
+"bmi","Body mass index","PREVENT input",193,1.14316176035065,TRUE,"Predictive mean matching, 5 donors","All other variables in this table",0.990756739853527
+"diabetes","Reported diabetes","PREVENT input",7,0.0414618255049458,TRUE,"Predictive mean matching, 5 donors","All other variables in this table",1.0104132912388
+"smoking","Current smoking","PREVENT input",13,0.0770005330806136,TRUE,"Predictive mean matching, 5 donors","All other variables in this table",0.994843162845424
+"bp_tx","Antihypertensive treatment","PREVENT input",19,0.112539240656281,TRUE,"Predictive mean matching, 5 donors","All other variables in this table",0.98489806174039
+"statin","Statin use","PREVENT input",287,1.69993484570278,TRUE,"Predictive mean matching, 5 donors","All other variables in this table",1.02368374110893
+"dbp","Diastolic BP","Needed for BP categories and next steps",957,5.66842385831902,TRUE,"Predictive mean matching, 5 donors","All other variables in this table",1.04242436193562
+"log_uacr","UACR (log scale)","Needed for BP categories and next steps",287,1.69993484570278,TRUE,"Predictive mean matching, 5 donors","All other variables in this table",0.996968646916391
+"hba1c","HbA1c","Auxiliary predictor",773,4.57857015933187,TRUE,"Predictive mean matching, 5 donors","All other variables in this table",1.01129339929349
+"pir","Income-to-poverty ratio","Auxiliary predictor",1771,10.4898418527513,TRUE,"Predictive mean matching, 5 donors","All other variables in this table",0.991416981904939
+"education","Education (five levels)","Auxiliary predictor",10,0.0592311792927797,TRUE,"Predictive mean matching, 5 donors","All other variables in this table",1.0188981615812
+"race","Race and ethnicity (five groups)","Auxiliary predictor",0,0,FALSE,"Complete; predictor only","",
+"log_weight","Examination weight (log scale)","Survey design",0,0,FALSE,"Complete; predictor only","",
+"cluster_id","Primary sampling unit within stratum (fixed effect)","Survey design",0,0,FALSE,"Complete; predictor only","",

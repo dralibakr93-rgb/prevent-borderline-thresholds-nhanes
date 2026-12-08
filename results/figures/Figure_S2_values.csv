@@ -1,0 +1,13 @@
+"variable","label","candidates","missing_n","missing_percent","range","below_range_n","above_range_n","outside_range_n","outside_range_percent"
+"any","At least one input",16883,2260,13.3862465201682,"",NA,NA,2500,14.8077948231949
+"egfr","eGFR (serum creatinine)",16883,1073,6.35550553811526,"15–140 mL/min/1.73 m²",42,2,44,0.260617188888231
+"tc","Total cholesterol",16883,1012,5.99419534442931,"130–320 mg/dL",554,97,651,3.85594977195996
+"hdl","HDL cholesterol",16883,1012,5.99419534442931,"20–100 mg/dL",17,200,217,1.28531659065332
+"sbp","Systolic BP",16883,957,5.66842385831902,"90–200 mmHg",84,34,118,0.698927915654801
+"statin","Statin use",16883,287,1.69993484570278,"",NA,NA,NA,NA
+"bmi","Body mass index",16883,193,1.14316176035065,"18.5–39.9 kg/m²",183,1400,1583,9.37629568204703
+"bp_tx","Antihypertensive treatment",16883,19,0.112539240656281,"",NA,NA,NA,NA
+"smoking","Current smoking",16883,13,0.0770005330806136,"",NA,NA,NA,NA
+"diabetes","Reported diabetes",16883,7,0.0414618255049458,"",NA,NA,NA,NA
+"age","Age",16883,0,0,"",NA,NA,NA,NA
+"sex","Sex",16883,0,0,"",NA,NA,NA,NA

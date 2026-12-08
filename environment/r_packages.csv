@@ -1,0 +1,17 @@
+package,version,how_loaded,purpose,used_by
+R,4.6.0,Interpreter,R 4.6.0 under a UTF-8 locale,all
+survey,4.5,Attached by code/00_setup.R,"Survey designs, Korn-Graubard proportions, jackknife replicates",all analysis scripts
+dplyr,1.2.1,Attached by code/00_setup.R,Data derivation and medication reconciliation,"03_derive_nhanes.R, 03_derive_samples.R, analysis scripts"
+haven,2.5.5,Attached by code/00_setup.R,Reading NHANES SAS transport files,02_read_nhanes.R
+mice,3.19.0,Attached by 19_missing_input_imputation.R,Multiple imputation of missing PREVENT inputs and Rubin pooling,"19_missing_input_imputation.R, 21_sensitivity_summary.R, helpers/imputation.R"
+ggplot2,4.0.3,Attached by helpers/figure_style.R,Figures,code/figures/*
+patchwork,1.3.2,Attached by helpers/figure_style.R,Figure panel layout,code/figures/*
+ragg,1.5.2,Called with ::,"PNG and TIFF export (600 dpi, LZW)",helpers/figure_style.R
+svglite,2.2.2,Called with ::,Vector drawing for the PDF export,helpers/figure_style.R
+rsvg,2.7.0,Called with ::,SVG to PDF conversion,helpers/figure_style.R
+qpdf,1.4.1,Called with ::,Rewrites each PDF without producer or creation-date properties,helpers/figure_style.R
+survival,3.8-6,Attached as a dependency of survey,No retained script calls it directly,-
+Matrix,1.7-5,Attached as a dependency of survey,No retained script calls it directly,-
+splines,4.6.0,Base R package,Natural splines for age standardization and imputation predictors,see code
+grid,4.6.0,Base R package,Figure drawing,see code
+tools,4.6.0,Base R package,MD5 checksums of raw files,see code
