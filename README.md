@@ -1,19 +1,21 @@
-# PREVENT total cardiovascular and heart failure thresholds in US adults with borderline ASCVD risk (NHANES)
+# Why US adults are at borderline PREVENT-ASCVD risk (NHANES)
 
-Analysis code for the paper "PREVENT Total Cardiovascular and Heart Failure Thresholds and Measured Risk
-Factors in US Adults With Borderline ASCVD Risk".
+Analysis code for the paper "Why US Adults Are at Borderline PREVENT-ASCVD Risk: Age, Untreated Blood
+Pressure, and the PREVENT Thresholds".
 
 Paper: *(citation and DOI to be added on acceptance)*
 
 The study describes US adults aged 30-79 years with borderline 10-year PREVENT-ASCVD risk (3% to <5%), no
 reported cardiovascular disease and no statin use, examined in NHANES 2011-March 2020 (n=1,383; 13.7 million
-weighted adults). It asks what the PREVENT-CVD (>=7.5%) and PREVENT-HF (>=5%) thresholds add to the measured
-blood pressure: how often the thresholds are met and point to a next step in care, and how many adults with
-untreated BP in the stage 2 range fall below both thresholds, overall, by age group and across 12
-sensitivity analyses.
+weighted adults). It asks why adults are in this band and what this means for their measured blood
+pressure: how often untreated BP in the stage 2 range sits below the PREVENT-CVD (>=7.5%) and PREVENT-HF
+(>=5%) thresholds, which inputs place adults in the band, how a systolic BP of 120 mmHg would change their
+estimate, how hypertension is detected, treated and controlled across age groups, and whether 30-year
+risk keeps the statin question open for adults aged 30-59 years.
 
-`run_all.R` produces every table and figure in the paper and supplement from the raw public files, and the
-analytic extract of the 1,383 adults with its data dictionary.
+`run_all.R` produces the tables and figures of the main pipeline from the raw public files, and the
+analytic extract of the 1,383 adults with its data dictionary. `run_extensions.sh` then runs the analyses
+added in revision (see "Analyses added in revision").
 
 ## Data sources
 
@@ -21,9 +23,9 @@ All sources are public and are used unmodified: the NHANES 2011-2012, 2013-2014 
 2017-March 2020 prepandemic public-use files (demographics, examination, questionnaire, laboratory and
 prescription medication files) and the prescription drug dictionary, https://wwwn.cdc.gov/nchs/nhanes/.
 
-`data/reference/raw_file_inventory.csv` lists the 57 raw `.xpt` files with source URL, size, SHA-256 and
+`data/reference/raw_file_inventory.csv` lists the 71 raw `.xpt` files with source URL, size, SHA-256 and
 MD5. `code/01_download_nhanes.R` downloads any file missing from `data/raw/nhanes/` and checks every file
-against its MD5 checksum. In the submission package the 57 raw files are included, unmodified, in
+against its MD5 checksum. In the submission package the 71 raw files are included, unmodified, in
 `data/raw/nhanes/`; they are not tracked in Git.
 
 ## Analytic extract
@@ -67,7 +69,7 @@ them; no retained script calls them. quantreg is no longer used. The full sessio
 is in `environment/sessionInfo.txt`. `code/00_setup.R` stops with a list of any missing packages. Figures
 use the Arial font.
 
-A complete run from the 57 raw files to the verification step took 16 minutes on an 8-core laptop, of
+A complete run of `run_all.R` from the raw files to the verification step took 16 minutes on an 8-core laptop, of
 which 15 minutes were the 20 imputations of `19_missing_input_imputation.R`. That script saves its
 completed imputations in `data/derived/`; later runs reuse them (and `21_sensitivity_summary.R` reads
 them), and a complete run from the raw files then took 1.4 minutes.
@@ -94,8 +96,46 @@ data/derived/                  intermediate files written by the pipeline (not i
 results/tables/                result CSVs
 results/figures/               figures (PNG and TIFF at 600 dpi with LZW compression; PDF)
 results/verification/          headline_check.csv and reproduction_check.csv
-environment/                   sessionInfo.txt and r_packages.csv of the last run
+run_extensions.sh              runs the analyses added in revision, after run_all.R
+code/analysis/23-29_*.py       measurement, systolic BP 120/130 recalculations, equity, pooled cohort equations, trend
+code/extensions/40-43_*.R      30-year risk, hypertension care and access, inputs at reference, age equivalent
+results/counterfactual/        systolic BP recalculations and threshold sensitivities
+results/measurement/           BP measurement analyses on the full 42,995-record design
+results/extensions/            equity, pooled cohort equations and trend
+results/thirty_year_care/      30-year risk, hypertension care and access, age equivalent, reproduction checks
+environment/                   sessionInfo.txt, r_packages.csv and requirements-python.txt
 ```
+
+## Analyses added in revision
+
+These analyses answer the revised question of the paper. Run them from the repository root after
+`run_all.R`, with `sh run_extensions.sh`, or one by one in this order:
+
+1. `python3 code/analysis/25_rebuild_frame.py` rebuilds the pooled 42,995-record frame from the raw files
+   and checks it against the analytic extract (`results/measurement/reproduction_check.csv`).
+2. `python3 code/analysis/26_measurement_full_frame.py`: repeated readings and BP measurement
+   (Supplementary Table S4).
+3. `python3 code/analysis/23_counterfactual_sbp_120_130.py`: PREVENT-ASCVD recalculated with systolic BP
+   at 120 and 130 mmHg and the threshold sensitivities (Results; Supplementary Table S5). It first
+   reproduces the published estimates and stops if they differ.
+4. `python3 code/analysis/27_equity.py`: untreated stage 2 BP by race and ethnicity, family income and
+   education, crude and age standardized (Supplementary Table S7).
+5. `python3 code/analysis/28_pce_migration.py`: the PREVENT band and the pooled cohort equations
+   (Supplementary Table S6).
+6. `python3 code/analysis/29_trend.py`: estimates by survey period.
+7. `Rscript code/extensions/40_checks_and_frame.R`: reproduction checks and the extended frame with
+   health insurance, usual source of care, fasting glucose and hsCRP (writes `data/derived/`).
+8. `Rscript code/extensions/41_new_analyses.R`: 30-year PREVENT-ASCVD, awareness, treatment and control
+   of hypertension with access to care, and the risk-enhancer comparison (Supplementary Tables S4 and S5).
+9. `Rscript code/extensions/42_leavers_30yr.R`: 30-year risk among adults aged 30-59 years moved below 3%
+   by a systolic BP of 120 mmHg.
+10. `Rscript code/extensions/43_age_equivalent.R`: the age-equivalent difference for untreated stage 2 BP.
+
+The Python scripts need Python 3.13 with the packages in `environment/requirements-python.txt` (pandas
+3.0.5, NumPy 2.5.3, SciPy 1.18.1). They implement the same survey estimation as
+`code/helpers/survey_helpers.R` (nested PSUs within strata, lonely PSUs adjusted, Korn-Graubard 95% CIs
+with design degrees of freedom). The R scripts 40-43 were last run with R 4.3.3 and survey 4.2.1; they use
+the frozen coefficient tables in `data/reference/`. Steps 1 and 7 need the 71 raw files.
 
 ## Survey design and models
 

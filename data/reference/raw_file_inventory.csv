@@ -56,3 +56,17 @@ TCHOL_I.xpt,nhanes,2015,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2015/DataFi
 TRIGLY_G.xpt,nhanes,2011,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2011/DataFiles/TRIGLY_G.xpt,157120,4b7f9c73f5169f8bb582823d00a8e488d6985ea9d8784f85ee63ff60179589a0,2f18536d5ef4bd3cd6ec333ee0fd047a
 TRIGLY_H.xpt,nhanes,2013,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2013/DataFiles/TRIGLY_H.xpt,161440,ebf6138309a51068d8d67e79e4935296d125dfbda6c562b4538bfc6f43095eca,6826ed9932fe7ea0c5c3f0058a8238d2
 TRIGLY_I.xpt,nhanes,2015,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2015/DataFiles/TRIGLY_I.xpt,154800,dd5a24f7b3bff19f899db38b766445bc4217b6ec6d1bd1accf7065a037e8a59d,ce87f1a0d64a73ab6af7cd6a0680c62a
+GLU_G.xpt,nhanes,2011,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2011/DataFiles/GLU_G.xpt,209200,e9c3816dbdfc21cd53a23d63c3610d2550662ee41a21df0a5b72c4a16cd1a8fd,a9cb7c8c50e3d40cd9d28bf423c84791
+GLU_H.xpt,nhanes,2013,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2013/DataFiles/GLU_H.xpt,161440,8aa3a41a8135eea6ad761bf7711ec18b29698d76aca3ae8fe487ef89ec9631da,6c34bf73c1e46416179af13718c93012
+GLU_I.xpt,nhanes,2015,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2015/DataFiles/GLU_I.xpt,103440,3a52f14346060819c79faa8d646c1dfc33d5a85c1df13d23e10aa4fff0d1bb87,df47783670402deb15069b48bcc92ca8
+HIQ_G.xpt,nhanes,2011,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2011/DataFiles/HIQ_G.xpt,1330000,074351daf2979b949c72636f767fa4f9578ceaaee10fe6eb877462229f25d009,ce1d97b67a4f64c0dcc05388dced4ebb
+HIQ_H.xpt,nhanes,2013,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2013/DataFiles/HIQ_H.xpt,1386960,1c2eec87f78f361cc8989973516bb8dd1b371da2cc70349dc6c84066c878a21e,7c0ba7712412724fbdfe2193243e98db
+HIQ_I.xpt,nhanes,2015,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2015/DataFiles/HIQ_I.xpt,1359200,08ff064a49bb59f4ec78c6f97095a4fd42e1d55db7d8884fcb34f7c722e943c2,4ae030a71a8ba2fef7b29ec866a445ba
+HSCRP_I.xpt,nhanes,2015,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2015/DataFiles/HSCRP_I.xpt,221200,fe171120e6aa16d1d6fe04232c0d7ba54b25f9b3855783d78516437f173aa396,bd307f1dab08dad0b60e7f9e29d109b5
+HUQ_G.xpt,nhanes,2011,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2011/DataFiles/HUQ_G.xpt,782640,b9ef438747fdc746185a2eb0bec9e63e36212efdc774f2c8bec7f680a60ee924,4655ece5acb3885f053b6651fe32fc32
+HUQ_H.xpt,nhanes,2013,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2013/DataFiles/HUQ_H.xpt,816160,a35e8ca0c5b7ca6a86a8d787cbd0c3132a10ef5f66b8b432c57885f7bbaa04dd,1d7922837144b7b6831edc69fed50b2b
+HUQ_I.xpt,nhanes,2015,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2015/DataFiles/HUQ_I.xpt,799840,583c2a8ff7268900871e04e8c381c17f1fd64b3f549c9f27a198720f653500b0,9757428b8ba7070a1e722fad4fa949b8
+P_GLU.xpt,nhanes,2017,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/P_GLU.xpt,164160,91b83c46fb4707c431838159135e93693a0572bce54074f5a890f0ee104732b3,b18d588f479a5d07053d480cb26a76a2
+P_HIQ.xpt,nhanes,2017,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/P_HIQ.xpt,1745440,e1691bad7b092733bed7411f5d4e40a6ec7083f8ead054e7214cb4eaa065e48c,07a51d6376fad687d8aef69112b619d6
+P_HSCRP.xpt,nhanes,2017,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/P_HSCRP.xpt,331760,e6954d17afa70755c26004bda6d4f0b256a5f30b0620cb70fdd6f520147218e1,9a111c710dee4d4efa64c14ccec14651
+P_HUQ.xpt,nhanes,2017,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/P_HUQ.xpt,873120,ce461efd357dd4d2eb347da89c00efd70894219aacd1d88d4a094b1f9554a7e3,dad5f110436e9d664992234051834e6b

@@ -1,0 +1,13 @@
+measure,a,b,both,a_only,b_only,neither,agreement_pct,kappa
+band membership,release (first usable reading omitted; all readings in 2017-March 2020),first reading only,1218,165,157,41455,99.2510757064775,0.8793800602490259
+untreated stage 2,release (first usable reading omitted; all readings in 2017-March 2020),first reading only,2144,166,353,40332,98.79288289335969,0.8856497352617011
+band membership,release (first usable reading omitted; all readings in 2017-March 2020),mean of first two readings,1294,89,91,41521,99.58134666821724,0.9328082098120966
+untreated stage 2,release (first usable reading omitted; all readings in 2017-March 2020),mean of first two readings,2208,102,189,40496,99.32317711361787,0.9345983923698142
+band membership,release (first usable reading omitted; all readings in 2017-March 2020),mean of all available readings,1341,42,37,41575,99.81625770438423,0.9704379933907603
+untreated stage 2,release (first usable reading omitted; all readings in 2017-March 2020),mean of all available readings,2258,52,60,40625,99.7395045935574,0.9744229217667872
+band membership,first reading only,mean of first two readings,1278,97,107,41513,99.52552622397953,0.923635950476003
+untreated stage 2,first reading only,mean of first two readings,2284,213,113,40385,99.24177229910455,0.92936967444472
+band membership,first reading only,mean of all available readings,1255,120,123,41497,99.43481800209327,0.9088132840692655
+untreated stage 2,first reading only,mean of all available readings,2204,293,114,40384,99.05337829980229,0.9104659625358318
+band membership,mean of first two readings,mean of all available readings,1323,62,55,41555,99.72787533434119,0.956248938656809
+untreated stage 2,mean of first two readings,mean of all available readings,2256,141,62,40536,99.52785207582276,0.9544489661137036

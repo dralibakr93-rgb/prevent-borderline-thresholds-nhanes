@@ -1,0 +1,25 @@
+frame,group,variable,n,N,weighted_pct,ci_lower,ci_upper,design_df,unreliable
+"band, not using statins (P2, n=1,383)",all,"statin (release definition, name or Multum class)",0,1383,0.0,0.0,0.266374847900612,72,True
+"band, not using statins (P2, n=1,383)",all,statin by drug name only,0,1383,0.0,0.0,0.266374847900612,72,True
+"band, not using statins (P2, n=1,383)",all,other lipid-lowering agent by name,25,1383,1.4077026655098244,0.811625824892101,2.2658006641378745,72,True
+"band, not using statins (P2, n=1,383)",all,statin status uncertain,0,1383,0.0,0.0,0.266374847900612,72,True
+"band, not using statins (P2, n=1,383)",would leave the band at SBP 120,"statin (release definition, name or Multum class)",0,199,0.0,0.0,1.8366327694415268,33,True
+"band, not using statins (P2, n=1,383)",would leave the band at SBP 120,statin by drug name only,0,199,0.0,0.0,1.8366327694415268,33,True
+"band, not using statins (P2, n=1,383)",would leave the band at SBP 120,other lipid-lowering agent by name,1,199,0.2009132526446235,2.1200238724654404e-05,2.3488842831696557,33,True
+"band, not using statins (P2, n=1,383)",would leave the band at SBP 120,statin status uncertain,0,199,0.0,0.0,1.8366327694415268,33,True
+"band, not using statins (P2, n=1,383)",would stay in the band at SBP 120,"statin (release definition, name or Multum class)",0,56,0.0,0.0,6.375009666236217,9,True
+"band, not using statins (P2, n=1,383)",would stay in the band at SBP 120,statin by drug name only,0,56,0.0,0.0,6.375009666236217,9,True
+"band, not using statins (P2, n=1,383)",would stay in the band at SBP 120,other lipid-lowering agent by name,0,56,0.0,0.0,6.375009666236217,9,True
+"band, not using statins (P2, n=1,383)",would stay in the band at SBP 120,statin status uncertain,0,56,0.0,0.0,6.375009666236217,9,True
+band including statin users (P1),all,"statin (release definition, name or Multum class)",422,1805,25.652679417582114,22.729939128921846,28.74729696907551,72,False
+band including statin users (P1),all,statin by drug name only,422,1805,25.652679417582114,22.729939128921846,28.74729696907551,72,False
+band including statin users (P1),all,other lipid-lowering agent by name,44,1805,2.210339144089769,1.5182723477460172,3.103444007020198,72,False
+band including statin users (P1),all,statin status uncertain,0,1805,0.0,0.0,0.204161359460115,72,True
+band including statin users (P1),would leave the band at SBP 120,"statin (release definition, name or Multum class)",20,219,14.698618642481337,6.88531407008727,26.213340601025465,38,True
+band including statin users (P1),would leave the band at SBP 120,statin by drug name only,20,219,14.698618642481337,6.88531407008727,26.213340601025465,38,True
+band including statin users (P1),would leave the band at SBP 120,other lipid-lowering agent by name,1,219,0.17138177983618524,1.0899612475349473e-05,2.099792798806407,38,True
+band including statin users (P1),would leave the band at SBP 120,statin status uncertain,0,219,0.0,0.0,1.6703128093158912,38,True
+band including statin users (P1),would stay in the band at SBP 120,"statin (release definition, name or Multum class)",6,62,16.369570484990472,3.4588462375180185,41.00864848932385,10,True
+band including statin users (P1),would stay in the band at SBP 120,statin by drug name only,6,62,16.369570484990472,3.4588462375180185,41.00864848932385,10,True
+band including statin users (P1),would stay in the band at SBP 120,other lipid-lowering agent by name,0,62,0.0,0.0,5.7762634429290936,10,True
+band including statin users (P1),would stay in the band at SBP 120,statin status uncertain,0,62,0.0,0.0,5.7762634429290936,10,True

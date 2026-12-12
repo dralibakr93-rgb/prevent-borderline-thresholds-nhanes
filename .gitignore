@@ -2,3 +2,6 @@
 data/raw/nhanes/*.xpt
 data/analytic/*.rds
 *.rds
+__pycache__/
+data/derived/
+results/measurement/rebuilt_frame.csv.gz
