@@ -1,5 +1,6 @@
-# Download the 71 public NHANES files used by the analysis (2011-2012, 2013-2014 and 2015-2016
-# cycles, the 2017-March 2020 prepandemic files and the prescription drug dictionary), as listed in
+# Download the 81 public NHANES files used by the analysis (2011-2012, 2013-2014 and 2015-2016
+# cycles, the 2017-March 2020 prepandemic files, the prescription drug dictionary and ten files of the
+# August 2021-August 2023 release), as listed in
 # data/reference/raw_file_inventory.csv. Files already present in data/raw/nhanes are skipped;
 # every file is checked against the MD5 checksum in the inventory (the SHA-256 checksum is listed
 # as well).

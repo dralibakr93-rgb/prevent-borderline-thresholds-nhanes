@@ -20,7 +20,7 @@ dir.create(paths$verification, showWarnings = FALSE, recursive = TRUE)
 write.csv(check, file.path(paths$verification, "headline_check.csv"), row.names = FALSE)
 
 profiles <- check_prevent_profiles()
-expected_figures <- c(paste0("Figure_", 1:4), paste0("Figure_S", 1:3))
+expected_figures <- c(paste0("Figure_", 1:4), paste0("Figure_S", 1:3), "Graphical_abstract")
 
 ## The primary-analysis row of the sensitivity summary must reproduce the primary estimates.
 ss <- read_table("sensitivity_summary"); s1 <- ss[ss$scenario_id == "s01", ]

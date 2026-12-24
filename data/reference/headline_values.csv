@@ -8,17 +8,37 @@ CVD threshold %,thresholds_next_steps,"variable == 'cvd_threshold'",value,1,1,15
 HF threshold %,thresholds_next_steps,"variable == 'hf_threshold'",value,1,1,5.4
 HF threshold lower,thresholds_next_steps,"variable == 'hf_threshold'",lower,1,1,3.7
 HF threshold upper,thresholds_next_steps,"variable == 'hf_threshold'",upper,1,1,7.5
-BP or diabetes next step %,clinical_definition_sensitivity,"population == 'Primary nonusers' & metric == 'non_hf_union'",percent,1,1,3.4
-BP or diabetes next step lower,clinical_definition_sensitivity,"population == 'Primary nonusers' & metric == 'non_hf_union'",lower,1,1,2.2
-BP or diabetes next step upper,clinical_definition_sensitivity,"population == 'Primary nonusers' & metric == 'non_hf_union'",upper,1,1,4.9
-At least one next step %,thresholds_next_steps,"variable == 'strict_any'",value,1,1,8.4
-At least one next step lower,thresholds_next_steps,"variable == 'strict_any'",lower,1,1,6.2
-At least one next step upper,thresholds_next_steps,"variable == 'strict_any'",upper,1,1,11.0
 Untreated stage 2 BP %,table2_bp_review_categories,"key == 'u_st2'",overall,1,1,18.2
 Untreated stage 2 BP lower,table2_bp_review_categories,"key == 'u_st2'",overall_lower,1,1,14.8
 Untreated stage 2 BP upper,table2_bp_review_categories,"key == 'u_st2'",overall_upper,1,1,22.0
 Untreated stage 2 BP share below both %,table2_bp_review_categories,"key == 'u_st2'",share_below,1,1,92.7
 Untreated stage 1 BP without diabetes or kidney marker n,stage1_cvd_threshold,"population == 'Primary_nonusers'",N,1,0,250
 Untreated stage 1 BP: CVD threshold %,stage1_cvd_threshold,"population == 'Primary_nonusers'",estimate,1,1,12.6
-At least one next step with imputation %,missing_input_imputation_pooled,"metric == 'strict_any'",percent,1,1,8.2
 Either threshold with statin users %,statin_user_sensitivity,"population == 'All_borderline' & variable == 'any_threshold'",estimate,1,1,22.1
+Never told of high BP among untreated stage 2 BP %,bp_checks,"measure == 'Never told of high BP' & group == 'All ages'",percent,1,1,67.2
+Every reading in the stage 2 range %,bp_checks,"measure == 'Every reading 140/90 mmHg or higher' & group == 'All ages'",percent,1,1,72.8
+Untreated stage 2 BP aged 30-49 %,age_groups_thresholds_bp,"measure == 'untreated_stage2' & age_group == '30-49'",percent,1,1,33.1
+Untreated stage 2 BP aged 60-79 %,age_groups_thresholds_bp,"measure == 'untreated_stage2' & age_group == '60-79'",percent,1,1,7.3
+Reference profile in band aged 60-79 %,reference_profile_by_age,"sbp == 120 & nonhdl == 130 & group == '60-79'",percent,1,1,64.3
+Reference profile in band all ages %,reference_profile_by_age,"sbp == 120 & nonhdl == 130 & group == 'All ages'",percent,1,1,30.1
+Below 3% at 120 mmHg among untreated stage 2 BP %,untreated_stage2_systolic_levels,"measure == 'Systolic BP 120 mmHg' & group == 'All with untreated stage 2 BP'",percent,1,1,77.8
+Below 3% with not smoking among smokers %,one_input_at_reference,"input == 'Not smoking' & measure == 'Below 3%, adults with the factor' & group == 'All adults'",percent,1,1,84.9
+Same adults: systolic BP minus cholesterol,one_input_same_adults,"grepl('cholesterol above 130', comparison)",difference,1,1,42.4
+Treated aged 30-49 with hypertension %,hypertension_care,"definition == '140/90 mmHg' & measure == 'Treated' & group == '30-49'",percent,1,1,39.9
+Told aged 30-49 with hypertension %,hypertension_care,"definition == '140/90 mmHg' & measure == 'Told of high BP' & group == '30-49'",percent,1,1,73.8
+Predicted CVD events below both thresholds %,joint_risk_groups,"population == 'All adults in the band' & group == 'Below both'",predicted_cvd_events_percent,1,1,77.7
+30-year risk of 10% or higher after 120 mmHg %,thirty_year_share,"measure == 'Below 3% at 120 mmHg, 30-year estimate 10% or higher' & group == 'All ages'",percent,1,1,93.0
+Pooled cohort equations 5% to <7.5% %,pooled_cohort_categories,"measure == '5% to <7.5%'",percent,1,1,41.2
+"1.51 million untreated, never told, below both",not_told_below_both,group == 'All ages',millions,1,2,1.51
+"Untreated, never told, below both %",not_told_below_both,group == 'All ages',percent,1,1,11.0
+Untreated among men told %,told_but_untreated,"measure == 'Untreated, among adults told of high BP: men' & group == 'All ages'",percent,1,1,29.0
+Untreated among women told %,told_but_untreated,"measure == 'Untreated, among adults told of high BP: women' & group == 'All ages'",percent,1,1,11.2
+2021-2023 sample n,confirmation_flow,"grepl('^2021', sample)",analyzed,1,0,364
+2021-2023 untreated stage 2 BP %,confirmation_2021_2023,"sample == '2021-2023, no cholesterol medicine (question)' & measure == 'Untreated stage 2 BP' & group == 'All ages'",percent,1,1,13.3
+2021-2023 below both thresholds %,confirmation_2021_2023,"sample == '2021-2023, no cholesterol medicine (question)' & measure == 'Below both thresholds'",percent,1,1,90.0
+2011-March 2020 question-based untreated stage 2 BP %,confirmation_2021_2023,"sample == '2011-March 2020, no cholesterol medicine (question)' & measure == 'Untreated stage 2 BP' & group == 'All ages'",percent,1,1,18.7
+Untreated stage 2 BP below 3% %,untreated_stage2_by_risk_category,"measure == 'Untreated stage 2 BP' & group == 'Below 3%'",percent,1,1,5.7
+Untreated stage 2 BP at 5% to <10% %,untreated_stage2_by_risk_category,"measure == 'Untreated stage 2 BP' & group == '5% to <10%'",percent,1,1,21.6
+Same adults: difference at non-HDL cholesterol 160 or higher,same_adults_raised_cholesterol,"group == '160 or higher'",difference,1,1,21.3
+Told but untreated aged 30-49 %,care_gaps_by_age,"group == '30-49'",told_untreated,1,1,33.9
+Visit in the past 12 months difference,access_differences,"grepl('visit', measure)",difference,1,1,-16.2

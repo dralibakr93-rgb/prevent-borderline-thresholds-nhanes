@@ -1,5 +1,0 @@
-"analysis","group","measure","n","N","percent","lower","upper","millions","NCHS","NCHS_detail"
-"enhancers_fasting","Stay borderline","Metabolic syndrome (>=3 of 5; fasting subsample)",178,444,38,31.1,45.3,3.74,"PRESENT","PRESENT: meets numerical NCHS criteria"
-"enhancers_fasting","Leave band","Metabolic syndrome (>=3 of 5; fasting subsample)",130,202,70,61.2,77.8,3.05,"PRESENT","PRESENT: meets numerical NCHS criteria"
-"enhancers_fasting","Stay borderline","Fasting triglycerides >=175 mg/dL",89,450,19.7,14.5,25.8,1.96,"PRESENT","PRESENT: meets numerical NCHS criteria"
-"enhancers_fasting","Leave band","Fasting triglycerides >=175 mg/dL",49,204,20.7,14.8,27.8,0.92,"PRESENT","PRESENT: meets numerical NCHS criteria"
